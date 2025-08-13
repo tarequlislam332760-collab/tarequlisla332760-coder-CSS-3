@@ -1,0 +1,23 @@
+body{
+    display: flex;
+}
+.contact{
+ height: 600px;
+ width: 300px;
+    background-color: lightslategrey;
+    box-sizing: border-box;
+    padding: 30px;
+    
+}
+.div1{
+    width: 70vw;
+    background-color: powderblue;
+    box-sizing: border-box;
+    padding: 30px;
+}
+li{
+    list-style-type: square;
+}
+h2{
+    text-decoration: underline rgb(255, 113, 113);
+}
